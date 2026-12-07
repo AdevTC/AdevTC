@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "username": "AdevTC",
-  "updated_at_utc": "2026-11-30T19:15:24Z",
-  "retrieved_at_utc": "2026-11-30T19:15:31Z",
+  "updated_at_utc": "2026-12-07T19:36:31Z",
+  "retrieved_at_utc": "2026-12-07T19:36:36Z",
   "period": {
-    "start_date_utc": "2026-09-02",
-    "end_date_utc": "2026-11-30",
+    "start_date_utc": "2026-09-09",
+    "end_date_utc": "2026-12-07",
     "calendar_days": 90,
     "last_day_partial": true
   },
   "scope": "Commits públicos de autor AdevTC en ramas por defecto de repositorios propios, sin forks ni perfil; SHA deduplicadas. Incluye merges. No son contribuciones totales de GitHub. Días y rachas por fecha UTC del committer.",
-  "total_commits": 42,
-  "active_days": 10,
+  "total_commits": 46,
+  "active_days": 11,
   "best_streak_days_in_period": 2,
   "repositories_checked": 11,
   "active_repositories": 2,
   "commits_by_repository": {
     "AdevTC/2026-World-Cup-Simulator": 0,
     "AdevTC/auditor-facturas": 0,
-    "AdevTC/fantasya-app": 25,
+    "AdevTC/fantasya-app": 29,
     "AdevTC/JavaMySQLJDBC": 0,
     "AdevTC/Manchester-Piti": 17,
     "AdevTC/my-project": 0,
@@ -29,34 +29,6 @@
     "AdevTC/ZoppyApp": 0
   },
   "days": [
-    {
-      "date": "2026-09-02",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-03",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-04",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-05",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-06",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-07",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-08",
-      "commits": 0
-    },
     {
       "date": "2026-09-09",
       "commits": 0
@@ -387,6 +359,34 @@
     },
     {
       "date": "2026-11-30",
+      "commits": 4
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-03",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-04",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-05",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-06",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-07",
       "commits": 0
     }
   ]
