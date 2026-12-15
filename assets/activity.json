@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
   "username": "AdevTC",
-  "updated_at_utc": "2026-12-07T19:36:31Z",
-  "retrieved_at_utc": "2026-12-07T19:36:36Z",
+  "updated_at_utc": "2026-12-15T01:47:16Z",
+  "retrieved_at_utc": "2026-12-15T01:47:22Z",
   "period": {
-    "start_date_utc": "2026-09-09",
-    "end_date_utc": "2026-12-07",
+    "start_date_utc": "2026-09-17",
+    "end_date_utc": "2026-12-15",
     "calendar_days": 90,
     "last_day_partial": true
   },
   "scope": "Commits públicos de autor AdevTC en ramas por defecto de repositorios propios, sin forks ni perfil; SHA deduplicadas. Incluye merges. No son contribuciones totales de GitHub. Días y rachas por fecha UTC del committer.",
-  "total_commits": 46,
-  "active_days": 11,
-  "best_streak_days_in_period": 2,
-  "repositories_checked": 11,
-  "active_repositories": 2,
+  "total_commits": 269,
+  "active_days": 18,
+  "best_streak_days_in_period": 7,
+  "repositories_checked": 12,
+  "active_repositories": 3,
   "commits_by_repository": {
     "AdevTC/2026-World-Cup-Simulator": 0,
     "AdevTC/auditor-facturas": 0,
+    "AdevTC/closeteca": 223,
     "AdevTC/fantasya-app": 29,
     "AdevTC/JavaMySQLJDBC": 0,
     "AdevTC/Manchester-Piti": 17,
@@ -29,38 +30,6 @@
     "AdevTC/ZoppyApp": 0
   },
   "days": [
-    {
-      "date": "2026-09-09",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-10",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-11",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-12",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-13",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-14",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-15",
-      "commits": 0
-    },
-    {
-      "date": "2026-09-16",
-      "commits": 0
-    },
     {
       "date": "2026-09-17",
       "commits": 0
@@ -388,6 +357,38 @@
     {
       "date": "2026-12-07",
       "commits": 0
+    },
+    {
+      "date": "2026-12-08",
+      "commits": 0
+    },
+    {
+      "date": "2026-12-09",
+      "commits": 48
+    },
+    {
+      "date": "2026-12-10",
+      "commits": 35
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 20
+    },
+    {
+      "date": "2026-12-12",
+      "commits": 35
+    },
+    {
+      "date": "2026-12-13",
+      "commits": 24
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 56
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 5
     }
   ]
 }
